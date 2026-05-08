@@ -2,7 +2,7 @@
   "name": "Gator Jump",
   "short_name": "GatorJump",
   "description": "A Doodle Jump-style endless jumping game with a blue alligator",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#87CEEB",
   "theme_color": "#1E90FF",
